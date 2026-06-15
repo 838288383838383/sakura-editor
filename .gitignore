@@ -1,0 +1,4 @@
+target/
+nimcache/
+*.zip
+sakura-editor-v0.1.0-win64.zip
